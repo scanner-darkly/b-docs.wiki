@@ -1,4 +1,5 @@
-[[INSTALLATION|Game-of-Life-Installation]]  
-[[HOW TO USE|Game-of-Life-How-To-Use]]  
-[[VIDEO TUTORIALS|Game-of-Life-Videos]]  
-[[QUICK GUIDE|Game-of-Life-Quick-Guide]]  
+Game of Life
+    [[Installation|Game-of-Life-Installation]]  
+    [[How to Use|Game-of-Life-How-To-Use]]  
+    [[Video Tutorials|Game-of-Life-Videos]]  
+    [[Quick Guide|Game-of-Life-Quick-Guide]]  
