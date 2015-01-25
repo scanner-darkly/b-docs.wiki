@@ -1,2 +1,2 @@
-[[Game of Life|gameoflife]]  
-[[Binary Arc|binaryarc]]
+[[Game of Life]]  
+[[Binary Arc]]
