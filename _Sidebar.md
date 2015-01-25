@@ -1,2 +1,2 @@
-[[Conway's Game of Life for monome grid]]  
+[[Conway's Game of Life]]  
 [[Binary Arc]]
