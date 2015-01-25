@@ -8,10 +8,10 @@ Game of Life http://en.wikipedia.org/wiki/Conway%27s_Game_of_Life
   
 In a nutshell it's a cellular automaton defined by 2 very simple rules - a new cell is created if an empty cell has 3 neighbours, and a live cell stays alive if it has 2 or 3 neighbours. These simple rules can create amazingly complex and varied colonies of cells. But here this concept is taken further by putting the rules under CV control, and giving you the ability to kill or create new cells by touch.  
   
-[[INSTALLATION|gameoflife-installation]]  
-[[HOW TO USE|gameoflife-howtouse]]  
-[[VIDEO TUTORIALS|gameoflife-videos]]  
-[[QUICK GUIDE|gameoflife-quickguide]]  
+[[INSTALLATION|Game-of-Life-Installation]]  
+[[HOW TO USE|Game-of-Life-How-To-Use]]  
+[[VIDEO TUTORIALS|Game-of-Life-Videos]]  
+[[QUICK GUIDE|Game-of-Life-Quick-Guide]]  
   
 PLANNED FEATURES  
 - ability to pre-populate the grid with JSON  
