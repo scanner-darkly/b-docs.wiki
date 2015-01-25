@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/scanner-darkly/b-docs/master/gameoflife.jpg)
