@@ -1,7 +1,7 @@
 This is a sketch for nw2s::b module that implements Conway's Game of Life and translates it into triggers and control voltages by taking advantage of the ::b's vast number of outputs (the sketch generates 16 triggers and 16 control voltages). It's designed to work with a connected monome grid using it for both visualization and control.  
   
-For more information on how to connect a grid check [this link](http://www.muffwiggler.com/forum/viewtopic.php?t=122156) 
 For more information:  
+[how to connect a grid](http://www.muffwiggler.com/forum/viewtopic.php?t=122156)  
 nw2s::b http://nw2s.net/  
 monome grid http://monome.org/  
 Game of Life http://en.wikipedia.org/wiki/Conway%27s_Game_of_Life  
