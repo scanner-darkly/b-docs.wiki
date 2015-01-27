@@ -5,6 +5,7 @@ Either download the 1.1 firmware from [here](https://github.com/nw2s/b) (if you 
 * Make sure to update the following line:
     `binaryArc = BinaryArc::create(4, false);`
     * replace 4 with the number of encoders your arc has
-* upload your sketch to the ::b. Done!
+* Upload your sketch to the ::b. 
+* That's it!
 
 Disclaimer: _the 1.1 version of firmware is still in alpha, so there might be some things that don't fully work. Also, I only have arc4, the non push button edition,  so it's possible things won't work quite well with other models - please let me know if that's the case!_.
