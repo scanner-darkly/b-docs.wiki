@@ -1,4 +1,4 @@
-[Tutorial](https://www.youtube.com/watch?v=rTa8wdUYgrc)
+[Video Tutorial](https://www.youtube.com/watch?v=rTa8wdUYgrc)
 
 a couple of demo videos:  
 [BinaryArc v.1 demo](https://www.youtube.com/watch?v=zSjlk2crML0)  
