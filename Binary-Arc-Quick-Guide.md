@@ -1,0 +1,1 @@
+![Binary Arc quick guide](https://github.com/scanner-darkly/b-docs/blob/master/BinaryArc_quickguide.jpg)
