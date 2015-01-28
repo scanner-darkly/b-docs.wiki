@@ -14,13 +14,34 @@ So essentially you have a ring that is divided into several zones and has 2 diff
 
 **Quantization**  
   
-There is a quantized CV output for each ring. The way it's quantized is different from your typical quantizer in that it doesn't use the 1V/Oct scale. Instead each level (remember, the encoder steps through levels 0-15 for lit zones) is mapped to a scale note. Let's say we have the Major scale selected, which is defined as C, D, E, F, G, A, B notes. Then the levels will be mapped as follows:  
+There is a quantized CV output for each ring. The way it's quantized is different from your typical quantizer in that it doesn't use the 1V/Oct scale. Instead each level (remember, the encoder steps through levels 0-15 for lit zones) is mapped to a scale note. All scales used in the sketch are assumed to be octave repeating to have enough notes for 16 levels. Let's say we have the Major scale selected, which is defined as C, D, E, F, G, A, B notes. Then the levels will be mapped as follows:  
 
 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| C | D | E | F | G | A | B | C+1 | D+1 | E+1 | F+1 | G+1 | A+1 | B+1 | C+2 | D+2 |
+| C0 | D0 | E0 | F0 | G0 | A0 | B0 | C1 | D1 | E1 | F1 | G1 | A1 | B1 | C2 | D2 |
 
-So increasing level by one makes it jump to the next note within the chosen scale ("+1"/"+2" denotes one and two octaves up respectively). The quantized output is always limited to 3 octaves to keep it usable.  
+So increasing level by one makes it jump to the next note within the chosen scale. The quantized output is always limited to 3 octaves to keep it usable. 
+
+Analog inputs 1-4 transpose the value for all zones. The whole CV range here is mapped to one octave scale (negative CV is ignored). What this means is - say, there are 5 notes in a scale. Then CV applied to one of the analog inputs 1-4 will result in a value between 0 and 4 which will be used as the base note - this is the value assigned to the dark zones and it is added to the level set by the encoder for the lit zones. Example: using the Major scale above let's say the active zone level is set with the encoder to 4. The transpose CV is +5V which translates into 6 (seven notes in the scale - 1). So the dark zone level will be 6 which translates into B0, and the lit zone level will be 4+6=10 which translates into F1. Hope this makes sense! 
+
+The sketch supports 16 (completely arbitrarily chosen) scales. The currently selected scale is indicated by the red LED on the left. Use the digital input 3 to switch to the next scale. Here is the list of supported scales:
+
+* chromatic
+* major
+* harmonic minor
+* Yo
+* Ukrainian Dorian
+* Persian
+* Iwato
+* Hungarian
+* enigmatic
+* Prometheus
+* Phrygian dominant
+* Tritone
+* Acoustic
+* Altered
+* Hirajoshi
+* Insen
   
 
 
