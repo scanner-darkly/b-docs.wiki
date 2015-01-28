@@ -45,8 +45,30 @@ The sketch supports 16 (completely arbitrarily chosen) scales. The currently sel
   
 **Phase and Divisor CVs**
   
-Strictly binary zones would be pretty boring - let's make them more interesting by taking advantage of the Phase CVs. Analog inputs 5-8 influence the phase of each ring. The full positive CV range here maps to a phase shift between 0 and 360 degrees (negative CVs are ignored). Changes applied here take effect immediately (or rather with up to a 110ms delay if we really want to be accurate).  
+Strictly binary zones would be pretty boring - let's make them more interesting by taking advantage of the Phase CVs. Analog inputs 5-8 control the phase of each ring. The full positive CV range here maps to a phase shift between 0 and 360 degrees (negative CVs are ignored). Changes applied here take effect immediately (or rather with up to a 110ms delay if we really want to be accurate).  
   
+If as a result of phase adjustment the current position changes from being in a lit zone to being in a dark zone or vice versa the output CVs and the gate will reflect that change immediately, and the trigger will be fired since it means we crossed a zone boundary.  
   
+In addition to controlling the number of zones with the encoders you can also control them with the divisor CVs which is what the analog inputs 9-12 are for (this is also how you can change it if you don't have an arc attached). You can use both the encoders and the divisor CVs at the same time - both are added up to determine the actual divisor (a reminder: divisor can be 2/4/8/16/32).  
   
-Note: if you use arc2 the rings #3 and #4 will still work, you just won't be able to change the active zone values. You can still change the base notes and number of zones using control voltage though, so it's still possible to take advantage of the 2 extra zones!
+Of course, using the CV and gate outputs from the ::b itself for these can make for very interesting sequences once you start cross patching the rings.  
+  
+**Global pitch output**
+
+Analog out 16 is the global pitch output. The idea was to have individual outputs all being within the same scale to create chord variations, but if you want one complex sequence this is the output to use (or use it in addition to the individual outputs).
+
+You can control which rings get added to the global output by using the digital inputs 5-8. This is where those gates outputs can be very handy for creating variations.
+
+The global output is simply determined by adding all the current levels from all the added rings and quantizing this value in the same manner as described above.  
+  
+**Saving settings**  
+  
+You can save the current scale, the current number of zones and the active zone level to the SD card. To do so use the digital input 4 switch. Basically it saves everything that is determined by the encoders plus the currently selected scale. This is a nice way to try some different variations without losing your work - to go back to saved state simply press Reset. The saved configuration will also be loaded when the module is turned on. The CV values are not saved.  
+  
+**WARNING**: as I'm of the "let's try plugging an LFO here and see what happens" school of modular myself I should warn that this is one of the rare cases when you DON'T want to plug an LFO or a clock here. Not sure what would happen but writing to SD card several times a second is probably not a good thing...  
+  
+**Final notes**  
+
+All of the inputs / outputs have been covered at this point except one - digital input 2 is the global reset input and does exactly what you think it does. Plugging one of the gate or trigger outputs here lets you control the length of the overall sequence with one of the rings.  
+  
+Finally, if you use arc2 the rings #3 and #4 will still work, you just won't be able to change the active zone values. You can still change the base notes and number of zones using control voltage though, so it's still possible to take advantage of the 2 extra zones!
