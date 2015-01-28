@@ -43,10 +43,10 @@ The sketch supports 16 (completely arbitrarily chosen) scales. The currently sel
 * Hirajoshi
 * Insen
   
-** Phase and Divisor CVs **
-
-Strictly binary zones would be pretty boring - let's make them more interesting by taking advantage of the Phase CVs. Analog inputs 5-8 influence the phase of each ring. The full positive CV range here maps to a phase shift between 0 and 360 degrees (negative CVs are ignored). Changes applied here take effect immediately (or rather with up to a 110ms delay if we really want to be accurate).
-
+**Phase and Divisor CVs**
+  
+Strictly binary zones would be pretty boring - let's make them more interesting by taking advantage of the Phase CVs. Analog inputs 5-8 influence the phase of each ring. The full positive CV range here maps to a phase shift between 0 and 360 degrees (negative CVs are ignored). Changes applied here take effect immediately (or rather with up to a 110ms delay if we really want to be accurate).  
+  
   
   
 Note: if you use arc2 the rings #3 and #4 will still work, you just won't be able to change the active zone values. You can still change the base notes and number of zones using control voltage though, so it's still possible to take advantage of the 2 extra zones!
